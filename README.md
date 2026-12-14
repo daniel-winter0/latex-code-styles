@@ -21,7 +21,7 @@ This collection uses the LaTeX `listings` and `xcolor` packages to provide consi
 
 ---
 
-## 1. Folder Structure
+## 1. Example Directory Structure
 
 ```text
 latex-code-styles/
