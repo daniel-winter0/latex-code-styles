@@ -1,0 +1,56 @@
+
+% ========================================
+% CSS CODE STYLE
+% ========================================
+
+% CSS colours
+\definecolor{cssselector}{RGB}{0,80,170}
+\definecolor{cssproperty}{RGB}{155,65,155}
+\definecolor{cssvalue}{RGB}{185,85,20}
+\definecolor{csscomment}{RGB}{40,130,70}
+
+% Define CSS language
+\lstdefinelanguage{CSS}{
+    sensitive=true,
+    alsoletter={-},
+    morecomment=[s]{/*}{*/},
+    morestring=[b]",
+    morestring=[b]',
+    morekeywords={
+        color,background,background-color,
+        font,font-size,font-family,font-weight,
+        margin,padding,border,border-radius,
+        width,height,max-width,min-width,
+        display,position,top,right,bottom,left,
+        flex,grid,align-items,justify-content,
+        text-align,text-decoration,line-height,
+        opacity,overflow,transform,transition,
+        animation,box-shadow,z-index
+    }
+}
+
+% CSS syntax highlighting
+\lstdefinestyle{cssstyle}{
+    language=CSS,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{cssproperty}\bfseries,
+    stringstyle=\color{cssvalue},
+    commentstyle=\color{csscomment}\itshape,
+    numberstyle=\tiny\color{linenumbercolor},
+    backgroundcolor=\color{codebackground},
+    numbers=left,
+    numbersep=8pt,
+    breaklines=true,
+    showstringspaces=false,
+    keepspaces=true,
+    tabsize=2,
+    frame=single,
+    rulecolor=\color{codeborder},
+    moredelim=[s][\color{cssselector}\bfseries]{.}{\ },
+    moredelim=[s][\color{cssselector}\bfseries]{\#}{\ }
+}
+
+% External CSS file command
+\newcommand{\csscode}[1]{%
+    \lstinputlisting[style=cssstyle]{#1}%
+}

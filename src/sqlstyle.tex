@@ -1,0 +1,48 @@
+
+% ========================================
+% SQL CODE STYLE
+% ========================================
+
+% SQL colours
+\definecolor{sqlkeyword}{RGB}{0,75,170}
+\definecolor{sqlstring}{RGB}{185,85,20}
+\definecolor{sqlcomment}{RGB}{40,130,70}
+\definecolor{sqlfunction}{RGB}{145,65,165}
+
+% SQL syntax highlighting
+\lstdefinestyle{sqlstyle}{
+    language=SQL,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{sqlkeyword}\bfseries,
+    stringstyle=\color{sqlstring},
+    commentstyle=\color{sqlcomment}\itshape,
+    numberstyle=\tiny\color{linenumbercolor},
+    backgroundcolor=\color{codebackground},
+    numbers=left,
+    numbersep=8pt,
+    breaklines=true,
+    showstringspaces=false,
+    keepspaces=true,
+    tabsize=4,
+    frame=single,
+    rulecolor=\color{codeborder},
+    morekeywords={
+        SELECT,FROM,WHERE,INSERT,INTO,VALUES,
+        UPDATE,SET,DELETE,CREATE,DROP,ALTER,
+        TABLE,DATABASE,INDEX,PRIMARY,KEY,
+        FOREIGN,REFERENCES,NOT,NULL,UNIQUE,
+        DEFAULT,CHECK,CONSTRAINT,
+        JOIN,INNER,LEFT,RIGHT,OUTER,FULL,
+        ON,AS,GROUP,BY,ORDER,HAVING,
+        ASC,DESC,DISTINCT,LIMIT,OFFSET,
+        COUNT,SUM,AVG,MIN,MAX,
+        AND,OR,IN,IS,BETWEEN,LIKE,
+        UNION,ALL,EXISTS,CASE,WHEN,THEN,ELSE,
+        END,BEGIN,COMMIT,ROLLBACK
+    }
+}
+
+% External SQL file command
+\newcommand{\sqlcode}[1]{%
+    \lstinputlisting[style=sqlstyle]{#1}%
+}

@@ -1,0 +1,29 @@
+
+% ========================================
+% COMMON LATEX CODE STYLE CONFIGURATION
+% ========================================
+
+\usepackage{xcolor}
+\usepackage{listings}
+
+% Shared colours
+\definecolor{codebackground}{RGB}{248,248,248}
+\definecolor{codeborder}{RGB}{210,210,210}
+\definecolor{linenumbercolor}{RGB}{140,140,140}
+
+% Shared listings defaults
+\lstset{
+    basicstyle=\ttfamily\small,
+    backgroundcolor=\color{codebackground},
+    numbers=left,
+    numberstyle=\tiny\color{linenumbercolor},
+    numbersep=8pt,
+    breaklines=true,
+    breakatwhitespace=false,
+    showstringspaces=false,
+    keepspaces=true,
+    tabsize=4,
+    frame=single,
+    rulecolor=\color{codeborder},
+    captionpos=b
+}

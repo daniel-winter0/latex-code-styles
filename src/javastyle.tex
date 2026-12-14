@@ -1,0 +1,34 @@
+
+% ========================================
+% JAVA CODE STYLE
+% ========================================
+
+% Java colours
+\definecolor{javakeyword}{RGB}{0,70,160}
+\definecolor{javastring}{RGB}{190,85,20}
+\definecolor{javacomment}{RGB}{40,130,70}
+\definecolor{javanumber}{RGB}{140,70,160}
+
+% Java syntax highlighting
+\lstdefinestyle{javastyle}{
+    language=Java,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{javakeyword}\bfseries,
+    stringstyle=\color{javastring},
+    commentstyle=\color{javacomment}\itshape,
+    numberstyle=\tiny\color{linenumbercolor},
+    backgroundcolor=\color{codebackground},
+    numbers=left,
+    numbersep=8pt,
+    breaklines=true,
+    showstringspaces=false,
+    keepspaces=true,
+    tabsize=4,
+    frame=single,
+    rulecolor=\color{codeborder}
+}
+
+% External Java file command
+\newcommand{\javacode}[1]{%
+    \lstinputlisting[style=javastyle]{#1}%
+}

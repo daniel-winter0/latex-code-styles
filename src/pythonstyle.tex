@@ -1,0 +1,36 @@
+
+\usepackage{xcolor}
+\usepackage{listings}
+
+% Define Python code colours
+\definecolor{pygreen}{RGB}{0,128,0}
+\definecolor{pyblue}{RGB}{0,80,180}
+\definecolor{pyorange}{RGB}{200,100,0}
+\definecolor{pygray}{RGB}{120,120,120}
+\definecolor{pybg}{RGB}{248,248,248}
+
+% Define Python style
+\lstdefinestyle{pythonstyle}{
+    language=Python,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{pyblue}\bfseries,
+    stringstyle=\color{pyorange},
+    commentstyle=\color{pygreen}\itshape,
+    numberstyle=\tiny\color{pygray},
+    backgroundcolor=\color{pybg},
+    numbers=left,
+    numbersep=8pt,
+    breaklines=true,
+    breakatwhitespace=false,
+    showstringspaces=false,
+    tabsize=4,
+    frame=single,
+    rulecolor=\color{black!20},
+    captionpos=b,
+    keepspaces=true
+}
+
+% Reusable Python code command
+\newcommand{\pythoncode}[1]{%
+    \lstinputlisting[style=pythonstyle]{#1}%
+}

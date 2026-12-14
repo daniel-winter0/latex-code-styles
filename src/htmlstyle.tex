@@ -1,0 +1,45 @@
+
+% ========================================
+% HTML CODE STYLE
+% ========================================
+
+% HTML colours
+\definecolor{htmltag}{RGB}{0,80,170}
+\definecolor{htmlattribute}{RGB}{155,65,155}
+\definecolor{htmlstring}{RGB}{185,85,20}
+\definecolor{htmlcomment}{RGB}{40,130,70}
+
+% HTML syntax highlighting
+\lstdefinestyle{htmlstyle}{
+    language=HTML,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{htmltag}\bfseries,
+    stringstyle=\color{htmlstring},
+    commentstyle=\color{htmlcomment}\itshape,
+    numberstyle=\tiny\color{linenumbercolor},
+    backgroundcolor=\color{codebackground},
+    numbers=left,
+    numbersep=8pt,
+    breaklines=true,
+    showstringspaces=false,
+    keepspaces=true,
+    tabsize=2,
+    frame=single,
+    rulecolor=\color{codeborder},
+    alsoletter={-},
+    morekeywords={
+        html,head,body,title,meta,link,
+        script,style,div,span,p,a,img,
+        h1,h2,h3,h4,h5,h6,
+        ul,ol,li,table,tr,td,th,
+        form,input,button,textarea,
+        header,footer,main,section,article,
+        nav,aside,video,audio
+    },
+    morestring=[b]"
+}
+
+% External HTML file command
+\newcommand{\htmlcode}[1]{%
+    \lstinputlisting[style=htmlstyle]{#1}%
+}

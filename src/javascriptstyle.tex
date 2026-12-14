@@ -1,0 +1,53 @@
+
+% ========================================
+% JAVASCRIPT CODE STYLE
+% ========================================
+
+% JavaScript colours
+\definecolor{jskeyword}{RGB}{0,80,175}
+\definecolor{jsstring}{RGB}{190,90,15}
+\definecolor{jscomment}{RGB}{40,130,70}
+
+% Define JavaScript language
+\lstdefinelanguage{JavaScript}{
+    sensitive=true,
+    morecomment=[l]{//},
+    morecomment=[s]{/*}{*/},
+    morestring=[b]",
+    morestring=[b]',
+    morekeywords={
+        const,let,var,function,async,await,
+        export,import,from,of,undefined,
+        null,true,false,console,document,
+        window,return,typeof,instanceof,
+        class,extends,super,this,new,
+        if,else,for,while,do,switch,case,
+        break,continue,try,catch,finally,
+        throw,delete,void,yield,static,
+        get,set,default
+    }
+}
+
+% JavaScript syntax highlighting
+\lstdefinestyle{javascriptstyle}{
+    language=JavaScript,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{jskeyword}\bfseries,
+    stringstyle=\color{jsstring},
+    commentstyle=\color{jscomment}\itshape,
+    numberstyle=\tiny\color{linenumbercolor},
+    backgroundcolor=\color{codebackground},
+    numbers=left,
+    numbersep=8pt,
+    breaklines=true,
+    showstringspaces=false,
+    keepspaces=true,
+    tabsize=2,
+    frame=single,
+    rulecolor=\color{codeborder}
+}
+
+% External JavaScript file command
+\newcommand{\javascriptcode}[1]{%
+    \lstinputlisting[style=javascriptstyle]{#1}%
+}
