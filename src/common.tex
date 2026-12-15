@@ -1,8 +1,12 @@
-
 % ========================================
 % COMMON LATEX CODE STYLE CONFIGURATION
 % ========================================
 
+% Monospace font
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.85]{beramono}
+
+% Required packages
 \usepackage{xcolor}
 \usepackage{listings}
 
@@ -14,6 +18,9 @@
 % Shared listings defaults
 \lstset{
     basicstyle=\ttfamily\small,
+    commentstyle=\ttfamily\small,
+    keywordstyle=\ttfamily\small,
+    stringstyle=\ttfamily\small,
     backgroundcolor=\color{codebackground},
     numbers=left,
     numberstyle=\tiny\color{linenumbercolor},
@@ -25,5 +32,9 @@
     tabsize=4,
     frame=single,
     rulecolor=\color{codeborder},
-    captionpos=b
+    captionpos=b,
+    columns=fullflexible,
+    aboveskip=1em,
+    belowskip=1em,
+    framesep=5pt
 }
